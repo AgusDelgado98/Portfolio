@@ -13,7 +13,7 @@ const CANONICAL_PDF = 'public/cv/Agustin-Delgado-2026.pdf'
 const gitBlobSha = (buf) =>
   createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${buf.length}\0`), buf])).digest('hex')
 
-test('CV: the static file is a one-page PDF with the three portfolio hyperlinks and a photo', () => {
+test('CV: the static file is a one-page PDF with the four professional hyperlinks and a photo', () => {
   const pdf = read(CANONICAL_PDF)
   const raw = pdf.toString('latin1')
   assert.equal(raw.slice(0, 5), '%PDF-')
@@ -23,6 +23,7 @@ test('CV: the static file is a one-page PDF with the three portfolio hyperlinks 
   assert.equal((raw.match(/\/Subtype\s*\/Image/g) || []).length, 1, 'one photo')
   const uris = [...raw.matchAll(/\/URI\s*\(([^)]*)\)/g)].map((m) => m[1]).sort()
   assert.deepEqual(uris, [
+    'https://agustin-personal-site.vercel.app/',
     'https://github.com/AgusDelgado98',
     'https://portfolio-me-f104.vercel.app/',
     'https://www.linkedin.com/in/agustin-delgado-data98615190/',

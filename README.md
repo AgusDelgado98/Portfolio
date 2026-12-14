@@ -47,7 +47,7 @@ El JavaScript inicial de Home se mide con gzip nivel 9 y debe quedar en 110 KB o
 
 ## CV
 
-Hay un único CV oficial, en inglés (octubre de 2026; diseño azul suave, una página, «Data Analyst | Business Intelligence | Data Operations»). Todos los botones de descarga (Hero, cabecera, Contacto, pie y «Sobre mí») usan `CV_HREF` (`src/i18n/config.js`): `/cv/Agustin-Delgado-2026.pdf`, que se descarga como «Agustín Delgado 2026.pdf». El destino es el mismo en español y en inglés.
+Hay un único CV oficial, en inglés (diciembre de 2026; una página, «Data Analyst | SQL, Python, Power BI & Excel»). Todos los botones de descarga (Hero, cabecera, Contacto, pie y «Sobre mí») usan `CV_HREF` (`src/i18n/config.js`): `/cv/Agustin-Delgado-2026.pdf`, que se descarga como «Agustín Delgado 2026.pdf». El destino es el mismo en español y en inglés.
 
 - `public/cv/Agustin-Delgado-2026.pdf`: el archivo estático. `public/cv/Agustin_Delgado_CV_EN.pdf` es una copia idéntica de la ruta anterior.
 - `api/cv.js` y `api/cv-data/chunk1…7.js`: función de Vercel que reconstruye el PDF desde su payload base64 y verifica su SHA de blob de git antes de servirlo.
