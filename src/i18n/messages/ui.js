@@ -1,10 +1,10 @@
 /** Shared UI chrome. Retired Atlas, Data & BI, Operations and Casework-index copy was removed in F7. */
 export const uiEs = {
   "meta": {
-    "title": "Agustín Delgado | Software Developer & Data Analyst",
-    "description": "Portfolio de Agustín Delgado, Software Developer & Data Analyst. Aplicaciones que hoy se usan en el trabajo diario y proyectos de Business Intelligence, ciencia de datos, machine learning e IA aplicada.",
-    "ogTitle": "Agustín Delgado | Software Developer & Data Analyst",
-    "ogDescription": "Software Developer & Data Analyst · Business Intelligence · Ciencia de datos · IA aplicada"
+    "title": "Agustín Delgado | Data Analyst",
+    "description": "Portfolio de Agustín Delgado: análisis de datos con SQL, Python, Power BI y Excel. Proyectos de Business Intelligence, ciencia de datos e IA aplicada.",
+    "ogTitle": "Agustín Delgado | Data Analyst",
+    "ogDescription": "Data Analyst | SQL, Python, Power BI & Excel · Business Intelligence · Ciencia de datos · IA aplicada"
   },
   "lang": {
     "switchAria": "Idioma",
@@ -24,7 +24,7 @@ export const uiEs = {
     "projectsListAria": "Proyectos principales",
     "complementary": "en uso",
     "skipToContent": "Saltar al contenido",
-    "brandRole": "Software Developer & Data Analyst"
+    "brandRole": "Data Analyst | SQL, Python, Power BI & Excel"
   },
   "projects": {
     "title": "Proyectos",
@@ -139,7 +139,7 @@ export const uiEs = {
   "contact": {
     "pageTitle": "Contacto",
     "headline": "Hablemos.",
-    "pageLede": "Soy Software Developer y Data Analyst. Trabajo como analista de datos con dedicación parcial y busco roles donde profundizar en desarrollo de software, ciencia de datos, machine learning y analítica aplicada. Email, LinkedIn, GitHub o el CV.",
+    "pageLede": "Trabajo como analista de datos en Consultorio Barcala y me interesan los roles de análisis de datos y Business Intelligence. Podés contactarme por email o LinkedIn.",
     "rolesTitle": "Roles de interés",
     "roles": [
       "Data Science Junior / Trainee",
@@ -186,7 +186,7 @@ export const uiEs = {
       "titleLead": "Del análisis de datos a la",
       "titleEm": "ciencia de datos",
       "titleAfter": " aplicada.",
-      "lede": "Soy Software Developer y Data Analyst. Trabajo como analista de datos con dedicación parcial en healthcare analytics desde marzo de 2024, con SQL y Excel sobre datos operativos de una red de consultorios. Antes pasé tres años en administración y operaciones de consultorio.",
+      "lede": "Soy analista de datos en Consultorio Barcala desde marzo de 2023. Analizo datos con SQL, Python y Excel, y preparo informes y tableros en Power BI. Antes trabajé en administración en el mismo consultorio.",
       "lede2": "Estudio la Tecnicatura en Ciencia de Datos e IA y continúo formándome en DataCamp. Desarrollo aplicaciones para personas y organizaciones, y proyectos de forecasting y aprendizaje automático con la incertidumbre a la vista.",
       "english": "Inglés C2 · EF SET 76/100",
       "ctaProjects": "Ver proyectos",
@@ -216,7 +216,7 @@ export const uiEs = {
           "items": [
             {
               "title": "Analista de datos",
-              "meta": "Red de consultorios · Dedicación parcial · Desde mar 2024",
+              "meta": "Consultorio Barcala · Jornada parcial · Desde mar 2023",
               "bullets": ["Análisis y reporting", "Calidad de datos", "Apoyo a decisiones operativas"]
             }
           ]
@@ -313,7 +313,7 @@ export const uiEs = {
     "loading": "Cargando el caso"
   },
   "footer": {
-    "tagline": "Data Science · Machine Learning · Analítica aplicada",
+    "tagline": "Data Analyst | SQL, Python, Power BI & Excel",
     "aria": "Pie de página",
     "projects": "Proyectos",
     "contact": "Contacto",
@@ -328,10 +328,10 @@ export const uiEs = {
 
 export const uiEn = {
   "meta": {
-    "title": "Agustín Delgado | Software Developer & Data Analyst",
-    "description": "Agustín Delgado's portfolio, Software Developer & Data Analyst. Applications in daily use at work, plus Business Intelligence, data science, machine learning and applied AI projects.",
-    "ogTitle": "Agustín Delgado | Software Developer & Data Analyst",
-    "ogDescription": "Software Developer & Data Analyst · Business Intelligence · Data Science · Applied AI"
+    "title": "Agustín Delgado | Data Analyst",
+    "description": "Agustín Delgado’s portfolio: data analysis with SQL, Python, Power BI and Excel. Business Intelligence, data science and applied AI projects.",
+    "ogTitle": "Agustín Delgado | Data Analyst",
+    "ogDescription": "Data Analyst | SQL, Python, Power BI & Excel · Business Intelligence · Data Science · Applied AI"
   },
   "lang": {
     "switchAria": "Language",
@@ -351,7 +351,7 @@ export const uiEn = {
     "projectsListAria": "Featured projects",
     "complementary": "in use",
     "skipToContent": "Skip to content",
-    "brandRole": "Software Developer & Data Analyst"
+    "brandRole": "Data Analyst | SQL, Python, Power BI & Excel"
   },
   "projects": {
     "title": "Projects",
@@ -466,7 +466,7 @@ export const uiEn = {
   "contact": {
     "pageTitle": "Contact",
     "headline": "Let's talk.",
-    "pageLede": "I am a Software Developer and Data Analyst. I work as a data analyst with partial dedication and look for roles where I can go deeper into software development, data science, machine learning and applied analytics. Email, LinkedIn, GitHub or the CV.",
+    "pageLede": "I work as a data analyst at Consultorio Barcala and am interested in data analysis and Business Intelligence roles. You can reach me by email or on LinkedIn.",
     "rolesTitle": "Roles of interest",
     "roles": [
       "Junior Data Science / Data Science Trainee",
@@ -513,7 +513,7 @@ export const uiEn = {
       "titleLead": "From data analysis to applied",
       "titleEm": "data science",
       "titleAfter": ".",
-      "lede": "I am a Software Developer and Data Analyst. I work as a data analyst with partial dedication in healthcare analytics since March 2024, using SQL and Excel on operational data for a network of medical practices. Before that I spent three years in practice administration and operations.",
+      "lede": "I have worked as a data analyst at Consultorio Barcala since March 2023. I analyze data with SQL, Python and Excel and build reports and dashboards in Power BI. I previously worked in administration at the same practice.",
       "lede2": "I am studying a Higher Technical Degree in Data Science and AI and continue learning on DataCamp. I build applications for people and organizations, and forecasting and machine-learning projects with uncertainty kept in view.",
       "english": "English C2 · EF SET 76/100",
       "ctaProjects": "View projects",
@@ -543,7 +543,7 @@ export const uiEn = {
           "items": [
             {
               "title": "Data analyst",
-              "meta": "Medical practices network · Partial dedication · Since Mar 2024",
+              "meta": "Consultorio Barcala · Part-time · Since Mar 2023",
               "bullets": ["Analysis and reporting", "Data quality", "Support for operational decisions"]
             }
           ]
@@ -640,7 +640,7 @@ export const uiEn = {
     "loading": "Loading the case"
   },
   "footer": {
-    "tagline": "Data Science · Machine Learning · Applied Analytics",
+    "tagline": "Data Analyst | SQL, Python, Power BI & Excel",
     "aria": "Footer",
     "projects": "Projects",
     "contact": "Contact",

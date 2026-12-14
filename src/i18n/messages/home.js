@@ -12,12 +12,12 @@
 
 export const homeEs = {
   hero: {
-    eyebrow: 'Desarrollo de software · Datos · IA aplicada',
-    eyebrowShort: 'Software · Datos · IA aplicada',
-    titleLead: 'Del dato al código,',
-    titleAnd: 'del código a',
-    titleEm: 'la práctica',
-    subtitle: 'Desarrollo aplicaciones web y trabajo con datos. Me interesa entender cómo trabajan las personas y crear herramientas que les faciliten el día a día.',
+    eyebrow: 'Data Analyst | SQL, Python, Power BI & Excel',
+    eyebrowShort: 'Data Analyst · SQL · Python · BI',
+    titleLead: 'Del dato al',
+    titleAnd: 'análisis y a',
+    titleEm: 'la decisión',
+    subtitle: 'Analizo datos operativos y preparo tableros para que los equipos puedan seguir sus indicadores y tomar decisiones.',
     ctaPrimary: 'Ver proyectos',
     ctaSecondary: 'Sobre mí',
     figure: {
@@ -46,8 +46,8 @@ export const homeEs = {
     label: 'Perfil',
     title: 'Llego a la ciencia de datos desde una base de análisis de datos aplicada.',
     rows: [
-      { label: 'Base', text: 'Soy Software Developer y Data Analyst: trabajo con dedicación parcial como analista de datos en una red de consultorios médicos y desarrollo aplicaciones que hoy se usan en un gimnasio, en el ámbito sanitario y en geriátricos.' },
-      { label: 'Formación', text: 'Tecnicatura en Ciencia de Datos (en curso) y formación continua en DataCamp.' },
+      { label: 'Base', text: 'Trabajo como analista de datos en Consultorio Barcala desde marzo de 2023, tras una etapa administrativa en el mismo consultorio.' },
+      { label: 'Formación', text: 'Tecnicatura en Ciencia de Datos e IA (en curso) y formación continua en DataCamp.' },
       { label: 'Dirección', text: 'Modelado predictivo, inferencia causal, experimentación y machine learning aplicado.' },
     ],
     cta: 'Ver trayectoria',
@@ -220,12 +220,12 @@ export const homeEs = {
 
 export const homeEn = {
   hero: {
-    eyebrow: 'Software development · Data · Applied AI',
-    eyebrowShort: 'Software · Data · Applied AI',
-    titleLead: 'From data to code,',
-    titleAnd: 'from code to',
-    titleEm: 'practice',
-    subtitle: 'I build web applications and work with data. I care about understanding how people work and creating tools that make their day-to-day easier.',
+    eyebrow: 'Data Analyst | SQL, Python, Power BI & Excel',
+    eyebrowShort: 'Data Analyst · SQL · Python · BI',
+    titleLead: 'From data to',
+    titleAnd: 'analysis and',
+    titleEm: 'decisions',
+    subtitle: 'I analyze operational data and build dashboards to help teams track indicators and make decisions.',
     ctaPrimary: 'View projects',
     ctaSecondary: 'About me',
     figure: {
@@ -254,8 +254,8 @@ export const homeEn = {
     label: 'Profile',
     title: 'I come to data science from a foundation in applied data analysis.',
     rows: [
-      { label: 'Base', text: 'I am a Software Developer and Data Analyst: I work part-time as a data analyst at a network of medical practices, and I build applications that are used today in a gym, in healthcare and in nursing homes.' },
-      { label: 'Training', text: 'Higher technical degree in Data Science (in progress) and continuing education on DataCamp.' },
+      { label: 'Base', text: 'I have worked as a data analyst at Consultorio Barcala since March 2023, following an administrative role at the same practice.' },
+      { label: 'Training', text: 'Higher technical degree in Data Science and AI (in progress) and continuing education on DataCamp.' },
       { label: 'Direction', text: 'Predictive modeling, causal inference, experimentation and applied machine learning.' },
     ],
     cta: 'View background',

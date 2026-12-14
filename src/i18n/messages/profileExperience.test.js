@@ -19,21 +19,25 @@ function profileStrings(dict) {
 }
 
 test('current healthcare analytics role is canonical in ES and EN', () => {
-  assert.equal(es.contact.experienceJobs[0].role, 'Data Analyst | Healthcare Analytics')
-  assert.match(es.contact.experienceJobs[0].meta, /Mar 2024 – Presente/)
-  assert.match(en.contact.experienceJobs[0].meta, /Mar 2024 – Present/)
-  assert.match(es.hero.experience, /equipo de cinco personas/)
-  assert.match(en.hero.experience, /five-person team/)
+  assert.equal(es.contact.experienceJobs[0].role, 'Data Analyst')
+  assert.match(es.contact.experienceJobs[0].meta, /Mar 2023 – Presente/)
+  assert.match(en.contact.experienceJobs[0].meta, /Mar 2023 – Present/)
+  assert.match(es.hero.experience, /Consultorio Barcala/)
+  assert.match(en.hero.experience, /Consultorio Barcala/)
 })
 
-test('administrative role ends before the data role begins', () => {
-  const esAdmin = es.contact.experienceJobs.find((job) => job.org === 'Consultorio Barcala')
-  const enAdmin = en.contact.experienceJobs.find((job) => job.org === 'Consultorio Barcala')
+test('both roles use Consultorio Barcala and share the March 2023 transition', () => {
+  const esAdmin = es.contact.experienceJobs.at(1)
+  const enAdmin = en.contact.experienceJobs.at(1)
 
   assert.ok(esAdmin)
   assert.ok(enAdmin)
-  assert.match(esAdmin.meta, /Mar 2021 – Feb 2024/)
-  assert.match(enAdmin.meta, /Mar 2021 – Feb 2024/)
+  for (const locale of [es, en]) {
+    assert.equal(locale.contact.experienceJobs.length, 2)
+    assert.ok(locale.contact.experienceJobs.every((job) => job.org === "Consultorio Barcala"))
+  }
+  assert.match(esAdmin.meta, /Dic 2018 – Mar 2023/)
+  assert.match(enAdmin.meta, /Dec 2018 – Mar 2023/)
 })
 
 test('rendered professional copy contains no retired freelance/first-role narrative', () => {

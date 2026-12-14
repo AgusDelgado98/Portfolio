@@ -57,20 +57,20 @@ function keyPaths(value, prefix = '', out = []) {
 
 test('hero copy (ES): the approved headline, subtitle and actions', () => {
   const hero = homeEs.hero
-  assert.equal(`${hero.titleLead} ${hero.titleAnd} ${hero.titleEm}.`, 'Del dato al código, del código a la práctica.')
-  assert.equal(hero.subtitle, 'Desarrollo aplicaciones web y trabajo con datos. Me interesa entender cómo trabajan las personas y crear herramientas que les faciliten el día a día.')
-  assert.equal(hero.eyebrow, 'Desarrollo de software · Datos · IA aplicada')
+  assert.equal(`${hero.titleLead} ${hero.titleAnd} ${hero.titleEm}.`, 'Del dato al análisis y a la decisión.')
+  assert.equal(hero.subtitle, 'Analizo datos operativos y preparo tableros para que los equipos puedan seguir sus indicadores y tomar decisiones.')
+  assert.equal(hero.eyebrow, 'Data Analyst | SQL, Python, Power BI & Excel')
   assert.equal(hero.ctaPrimary, 'Ver proyectos')
   assert.equal(hero.ctaSecondary, 'Sobre mí')
 })
 
 test('hero copy (EN): the same structure, written for review', () => {
   const hero = homeEn.hero
-  assert.equal(`${hero.titleLead} ${hero.titleAnd} ${hero.titleEm}.`, 'From data to code, from code to practice.')
-  assert.equal(hero.subtitle, 'I build web applications and work with data. I care about understanding how people work and creating tools that make their day-to-day easier.')
+  assert.equal(`${hero.titleLead} ${hero.titleAnd} ${hero.titleEm}.`, 'From data to analysis and decisions.')
+  assert.equal(hero.subtitle, 'I analyze operational data and build dashboards to help teams track indicators and make decisions.')
   assert.equal(hero.ctaPrimary, 'View projects')
   assert.equal(hero.ctaSecondary, 'About me')
-  assert.equal(hero.eyebrow, 'Software development · Data · Applied AI')
+  assert.equal(hero.eyebrow, 'Data Analyst | SQL, Python, Power BI & Excel')
 })
 
 test('the h1 is the headline, split so only "decisiones" is italic; it is not a job title', () => {
@@ -91,14 +91,14 @@ test('Home positioning: no "Data Scientist" job title, no certificate wording, n
 
 test('profile: current work, training and direction are the confirmed facts, and nothing in progress is presented as completed', () => {
   const [base, training, direction] = homeEs.profile.rows
-  assert.match(base.text, /dedicación parcial/)
-  assert.match(training.text, /Tecnicatura en Ciencia de Datos \(en curso\)/)
+  assert.match(base.text, /Consultorio Barcala/)
+  assert.match(training.text, /Tecnicatura en Ciencia de Datos e IA \(en curso\)/)
   assert.match(training.text, /DataCamp/)
   assert.match(direction.text, /machine learning aplicado/)
   const [baseEn, trainingEn] = homeEn.profile.rows
-  assert.match(baseEn.text, /part-time/i)
-  assert.match(base.text, /Software Developer y Data Analyst/)
-  assert.match(baseEn.text, /Software Developer and Data Analyst/)
+  assert.match(baseEn.text, /Consultorio Barcala/)
+  assert.match(base.text, /analista de datos en Consultorio Barcala/)
+  assert.match(baseEn.text, /data analyst at Consultorio Barcala/)
   assert.match(trainingEn.text, /in progress/)
   assert.match(trainingEn.text, /DataCamp/)
   assert.equal(homeEs.profile.rows.length, 3)

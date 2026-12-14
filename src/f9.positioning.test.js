@@ -17,8 +17,8 @@ const es = translations.es
 const en = translations.en
 
 test('F9 SEO: titles and descriptions follow the approved positioning and stay under ~60 for titles', () => {
-  assert.match(es.meta.title, /Software Developer & Data Analyst/)
-  assert.match(en.meta.title, /Software Developer & Data Analyst/)
+  assert.match(es.meta.title, /Data Analyst/)
+  assert.match(en.meta.title, /Data Analyst/)
   for (const meta of [es.meta, en.meta]) assert.match(meta.description + meta.ogDescription, /Business Intelligence/)
   assert.match(es.meta.description, /ciencia de datos/)
   assert.match(es.meta.description, /IA aplicada/)
@@ -35,10 +35,10 @@ test('F9 SEO: titles and descriptions follow the approved positioning and stay u
 
 test('F9 index.html first-paint meta matches Spanish SEO copy', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8')
-  assert.match(html, /<title>Agustín Delgado \| Software Developer & Data Analyst<\/title>/)
-  assert.match(html, /og:title" content="Agustín Delgado \| Software Developer & Data Analyst"/)
+  assert.match(html, /<title>Agustín Delgado \| Data Analyst<\/title>/)
+  assert.match(html, /og:title" content="Agustín Delgado \| Data Analyst"/)
   assert.match(html, /Business Intelligence · Ciencia de datos · IA aplicada/)
-  assert.ok(!/og:title" content="Agustín Delgado \| Data Analyst"/i.test(html))
+  assert.doesNotMatch(html, /Software Developer|Full Stack/i)
   assert.match(html, /rel="canonical" href="https:\/\/portfolio-me-f104\.vercel\.app\/"/)
   assert.ok(!html.includes('decerno'))
 })
@@ -57,16 +57,16 @@ test('F9 Contact: target roles include DS/ML junior paths and keep Data Analyst 
   assert.match(enBlob, /Junior Machine Learning/i)
   assert.match(enBlob, /Data Analyst/)
   assert.match(enBlob, /BI Analyst/)
-  assert.match(es.contact.pageLede, /dedicación parcial/)
-  assert.match(en.contact.pageLede, /partial dedication/)
+  assert.match(es.contact.pageLede, /Consultorio Barcala/)
+  assert.match(en.contact.pageLede, /Consultorio Barcala/)
   assert.ok(!/Data Scientist/i.test(esBlob + enBlob + es.contact.pageLede + en.contact.pageLede))
 })
 
 test('F9 Footer and brand line carry the new positioning', () => {
-  assert.match(es.footer.tagline, /Data Science · Machine Learning · Analítica aplicada/)
-  assert.match(en.footer.tagline, /Data Science · Machine Learning · Applied Analytics/)
-  assert.ok(!/^Data Analyst · SQL/i.test(es.footer.tagline))
-  assert.ok(!/^Data Analyst · SQL/i.test(en.footer.tagline))
+  assert.match(es.footer.tagline, /Data Analyst \| SQL, Python, Power BI & Excel/)
+  assert.match(en.footer.tagline, /Data Analyst \| SQL, Python, Power BI & Excel/)
+  assert.equal(es.nav.brandRole, es.footer.tagline)
+  assert.equal(en.nav.brandRole, en.footer.tagline)
 })
 
 test('F9 ContactView renders lede and roles without inventing channels', () => {
@@ -81,8 +81,8 @@ test('F9 ContactView renders lede and roles without inventing channels', () => {
 })
 
 test('F9 EG8: experience copy still names the held role as Data Analyst, never Data Scientist', () => {
-  assert.equal(es.contact.experienceJobs[0].role, 'Data Analyst | Healthcare Analytics')
-  assert.equal(en.contact.experienceJobs[0].role, 'Data Analyst | Healthcare Analytics')
+  assert.equal(es.contact.experienceJobs[0].role, 'Data Analyst')
+  assert.equal(en.contact.experienceJobs[0].role, 'Data Analyst')
   for (const blob of [JSON.stringify(es.contact.experienceJobs), JSON.stringify(en.contact.experienceJobs)]) {
     assert.ok(!/Data Scientist/i.test(blob))
   }

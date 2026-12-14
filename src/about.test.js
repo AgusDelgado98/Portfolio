@@ -64,8 +64,8 @@ test('About sections and Contact channels are present in the pages', () => {
 test('About and Contact copy stays in parity and avoids the retired claims', () => {
   assert.equal(es.about.profile.titleEm, 'ciencia de datos')
   assert.equal(en.about.profile.titleEm, 'data science')
-  assert.match(es.about.profile.lede, /dedicación parcial/)
-  assert.match(en.about.profile.lede, /partial dedication/)
+  assert.match(es.about.profile.lede, /Consultorio Barcala/)
+  assert.match(en.about.profile.lede, /Consultorio Barcala/)
   assert.match(es.about.profile.lede2, /DataCamp/)
   assert.match(en.about.profile.lede2, /DataCamp/)
   assert.ok(!/certificado/i.test(es.about.path.areas.training.items.map((i) => i.meta).join(' ')))

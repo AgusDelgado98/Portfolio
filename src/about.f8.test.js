@@ -50,10 +50,10 @@ test('F8 About: R4 structure, dedicación parcial, DataCamp without certificate 
   assert.ok(!/decerno/i.test(about))
   assert.ok(!/Decisión bajo restricciones|Decision under constraints/i.test(JSON.stringify(es.about) + JSON.stringify(en.about)))
 
-  assert.match(es.about.profile.lede, /dedicación parcial/)
-  assert.match(en.about.profile.lede, /partial dedication/)
-  assert.match(es.contact.experienceJobs[0].meta, /Dedicación parcial/)
-  assert.match(en.contact.experienceJobs[0].meta, /Partial dedication/)
+  assert.match(es.about.profile.lede, /Consultorio Barcala/)
+  assert.match(en.about.profile.lede, /Consultorio Barcala/)
+  assert.match(es.contact.experienceJobs[0].meta, /Jornada parcial/)
+  assert.match(en.contact.experienceJobs[0].meta, /Part-time/)
 
   const training = JSON.stringify(es.about.path.areas.training) + JSON.stringify(en.about.path.areas.training)
   assert.match(training, /DataCamp/)
